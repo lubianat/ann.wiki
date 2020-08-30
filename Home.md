@@ -41,4 +41,6 @@ And, of course, the more people contributing to the actual code, testing, design
 
 # Related works
 
-Check works related to Annote Them All at the [[Related works]] page.
+There have been other community annotation projects. If you are intested, you can check them at the [[Related works]] page.
+
+If you are looking for relevant bibliography, the [[Bibliography]] page is the place for you. 
