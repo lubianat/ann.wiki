@@ -1,4 +1,7 @@
-Welcome to the Annotate Them All wiki!
+**NOTE: THE WIKI HAS NOT BEEN MAINTAINED, INFORMATION MIGHT BE OUTDATED**
+
+
+
 
 ## Project description
 
